@@ -1,0 +1,135 @@
+# گزارش تطبیق فایل‌ها
+
+- فایل‌های نسخه جدید: 58
+- فایل‌های نسخه قبلی Next.js: 80
+- مسیرهای مشترک: 16
+- فایل‌های مختص نسخه قبلی: 64
+- فایل‌های مختص نسخه جدید: 42
+
+## مسیرهای مشترک (برای ادغام منطقی نیازمند بازبینی)
+- `drizzle.config.json`
+- `eslint.config.mjs`
+- `next.config.ts`
+- `package.json`
+- `postcss.config.mjs`
+- `src/app/api/health/route.ts`
+- `src/app/api/newsletter/route.ts`
+- `src/app/api/orders/route.ts`
+- `src/app/api/reviews/route.ts`
+- `src/app/globals.css`
+- `src/app/layout.tsx`
+- `src/components/product-card.tsx`
+- `src/db/index.ts`
+- `src/db/schema.ts`
+- `src/db/seed.ts`
+- `tsconfig.json`
+
+## فایل‌های فقط در نسخه قبلی (در reference نگهداری شده‌اند)
+- `.gitignore`
+- `src/app/about/page.tsx`
+- `src/app/account/actions.ts`
+- `src/app/account/addresses/page.tsx`
+- `src/app/account/forgot-password/page.tsx`
+- `src/app/account/login/page.tsx`
+- `src/app/account/orders/page.tsx`
+- `src/app/account/page.tsx`
+- `src/app/account/profile/page.tsx`
+- `src/app/account/register/page.tsx`
+- `src/app/account/reset-password/page.tsx`
+- `src/app/account/wishlist/page.tsx`
+- `src/app/admin/actions.ts`
+- `src/app/admin/banners/page.tsx`
+- `src/app/admin/categories/page.tsx`
+- `src/app/admin/coupons/page.tsx`
+- `src/app/admin/customers/page.tsx`
+- `src/app/admin/layout.tsx`
+- `src/app/admin/orders/[id]/page.tsx`
+- `src/app/admin/orders/page.tsx`
+- `src/app/admin/page.tsx`
+- `src/app/admin/products/[id]/page.tsx`
+- `src/app/admin/products/new/page.tsx`
+- `src/app/admin/products/page.tsx`
+- `src/app/admin/reviews/page.tsx`
+- `src/app/admin/settings/page.tsx`
+- `src/app/api/admin/upload/route.ts`
+- `src/app/api/coupons/route.ts`
+- `src/app/api/products/route.ts`
+- `src/app/api/track/route.ts`
+- `src/app/api/wishlist/route.ts`
+- `src/app/cart/page.tsx`
+- `src/app/category/[slug]/page.tsx`
+- `src/app/checkout/page.tsx`
+- `src/app/contact/page.tsx`
+- `src/app/not-found.tsx`
+- `src/app/order/[number]/page.tsx`
+- `src/app/page.tsx`
+- `src/app/product/[slug]/page.tsx`
+- `src/app/shop/page.tsx`
+- `src/app/terms/page.tsx`
+- `src/app/track-order/page.tsx`
+- `src/components/account-shell.tsx`
+- `src/components/admin/admin-nav.tsx`
+- `src/components/admin/image-uploader.tsx`
+- `src/components/admin/product-form.tsx`
+- `src/components/auth-forms.tsx`
+- `src/components/cart-view.tsx`
+- `src/components/checkout-form.tsx`
+- `src/components/footer.tsx`
+- `src/components/header.tsx`
+- `src/components/logo.tsx`
+- `src/components/motion.tsx`
+- `src/components/product-detail.tsx`
+- `src/components/providers.tsx`
+- `src/components/shop-filters.tsx`
+- `src/components/shop-view.tsx`
+- `src/components/storefront-shell.tsx`
+- `src/components/track-order-form.tsx`
+- `src/lib/auth.ts`
+- `src/lib/data.ts`
+- `src/lib/i18n.ts`
+- `src/lib/pricing.ts`
+- `src/lib/settings.ts`
+
+## فایل‌های فقط در نسخه جدید
+- `src/app/(storefront)/about/page.tsx`
+- `src/app/(storefront)/cart/page.tsx`
+- `src/app/(storefront)/checkout/page.tsx`
+- `src/app/(storefront)/finder/page.tsx`
+- `src/app/(storefront)/journal/page.tsx`
+- `src/app/(storefront)/layout.tsx`
+- `src/app/(storefront)/not-found.tsx`
+- `src/app/(storefront)/order-received/page.tsx`
+- `src/app/(storefront)/page.tsx`
+- `src/app/(storefront)/product/[slug]/page.tsx`
+- `src/app/(storefront)/shop/page.tsx`
+- `src/app/(storefront)/track/page.tsx`
+- `src/app/api/admin/login/route.ts`
+- `src/app/api/admin/logout/route.ts`
+- `src/app/api/admin/mutate/route.ts`
+- `src/app/api/cart/route.ts`
+- `src/app/api/checkout/route.ts`
+- `src/app/api/orders/confirm/route.ts`
+- `src/app/api/orders/track/route.ts`
+- `src/app/api/search/route.ts`
+- `src/app/store-admin/page.tsx`
+- `src/components/admin-dashboard.tsx`
+- `src/components/admin-login.tsx`
+- `src/components/bag-finder.tsx`
+- `src/components/cart-page-client.tsx`
+- `src/components/cart-provider.tsx`
+- `src/components/catalog-view.tsx`
+- `src/components/checkout-client.tsx`
+- `src/components/craft-scene.tsx`
+- `src/components/home-hero.tsx`
+- `src/components/mini-cart.tsx`
+- `src/components/order-received-client.tsx`
+- `src/components/product-purchase.tsx`
+- `src/components/reveal.tsx`
+- `src/components/review-form.tsx`
+- `src/components/site-footer.tsx`
+- `src/components/site-header.tsx`
+- `src/components/track-order-client.tsx`
+- `src/lib/admin-auth.ts`
+- `src/lib/cart-engine.ts`
+- `src/lib/format.ts`
+- `src/lib/store-data.ts`
